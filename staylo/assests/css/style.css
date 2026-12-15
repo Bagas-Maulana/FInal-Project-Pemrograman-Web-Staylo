@@ -1,0 +1,15 @@
+:root{--ink:#12263a;--lagoon:#1f7a8c;--mist:#eef3f5;--brass:#c9962b}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--mist);color:var(--ink)}
+.staylo-nav{background:var(--ink)}
+.navbar-brand{font-weight:800;letter-spacing:.5px;color:var(--brass)!important}
+.nav-link.active{color:#fff!important;border-bottom:2px solid var(--brass)}
+.btn-primary{background:var(--lagoon);border-color:var(--lagoon)}
+.btn-primary:hover{background:#17606e;border-color:#17606e}
+.card{border:0;border-radius:10px;box-shadow:0 1px 3px rgba(18,38,58,.08)}
+.stat{border-left:4px solid var(--lagoon)}
+.stat.brass{border-left-color:var(--brass)}
+.stat .num{font-size:1.8rem;font-weight:800}
+.table thead th{background:var(--ink);color:#fff;font-weight:500;white-space:nowrap}
+.login-wrap{min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,var(--ink) 55%,var(--lagoon))}
+.login-card{width:min(400px,92vw)}
+.login-card h1{font-weight:800;color:var(--brass)}
