@@ -4,8 +4,8 @@ Staylo adalah aplikasi web reservasi hotel untuk mengelola tipe kamar, data kama
 
 | | |
 |---|---|
-| **Nama** | NAMA_LENGKAP |
-| **NIM** | NIM |
+| **Nama** | Maulana Bagas RIzqi Pratama |
+| **NIM** | 5025251248 |
 | **Mata Kuliah** | Pemrograman Web |
 
 ## Video Demo
@@ -34,31 +34,6 @@ Tonton demo aplikasi di YouTube: **[https://youtu.be/zpopYzMUdOw](https://youtu.
 - **Responsive**, tampil baik di desktop dan HP.
 - **Keamanan:** prepared statements (PDO), proteksi CSRF, dan output di-escape dengan `htmlspecialchars()`.
 
-## Struktur Folder
-
-```
-staylo/
-├── assets/
-│   ├── css/style.css
-│   └── js/app.js
-├── database/
-│   └── UAS_PemrogramanWeb_NIM_Nama.sql
-├── includes/
-│   ├── header.php
-│   └── footer.php
-├── config.php
-├── index.php
-├── login.php
-├── logout.php
-├── dashboard.php
-├── tipe.php / tipe_form.php
-├── kamar.php / kamar_form.php
-├── reservasi.php / reservasi_form.php
-├── status.php
-├── hapus.php
-└── README.md
-```
-
 ## Struktur Database
 
 ```
@@ -76,10 +51,10 @@ users (data akun login)
 ## Cara Instalasi (Localhost dengan XAMPP)
 
 ### 1. Siapkan XAMPP
-Install XAMPP, buka **XAMPP Control Panel**, lalu klik **Start** pada **Apache** dan **MySQL**.
+Buka **XAMPP Control Panel**, lalu klik **Start** pada **Apache** dan **MySQL**.
 
 ### 2. Ekstrak dan letakkan project
-1. Ekstrak file `UAS_PemrogramanWeb_5025251248_Maulana Bagas Rizqi Pratama`.
+1. Ekstrak file `UAS_Pemrograman Web_5025251248_Maulana Bagas Rizqi Pratama`.
 2. Pastikan nama foldernya `staylo`, lalu salin ke `C:\xampp\htdocs\`.
 3. Hasil akhirnya: `C:\xampp\htdocs\staylo\login.php` harus ada.
 
@@ -87,7 +62,7 @@ Install XAMPP, buka **XAMPP Control Panel**, lalu klik **Start** pada **Apache**
 Setelah mengekstrak ZIP, lakukan langkah ini pada folder `staylo/database/`:
 
 1. **Hapus semua isi** folder `database`.
-2. **Letakkan** file `UAS_PemrogramanWeb_5025251248_Maulana Bagas Rizqi Pratama.sql` ke dalam folder `database` tersebut.
+2. **Letakkan** file `UAS_Pemrograman Web_5025251248_Maulana Bagas Rizqi Pratama.sql` ke dalam folder `database` tersebut.
 
 > File `.sql` ini adalah hasil export database final dari phpMyAdmin, jadi pastikan hanya file ini yang ada di folder `database`.
 
